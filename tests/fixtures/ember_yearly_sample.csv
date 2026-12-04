@@ -1,0 +1,870 @@
+Area,ISO 3 code,Year,Electricity source,Is aggregated source,Generation (TWh),Capacity (GW)
+Brazil,BRA,2015,Solar,False,0.059,0.05
+Brazil,BRA,2015,Wind,False,21.626,7.68
+Brazil,BRA,2015,Hydro,False,359.743,94.84
+Brazil,BRA,2015,Bioenergy,False,49.88,14.08
+Brazil,BRA,2015,Nuclear,False,14.734,1.99
+Brazil,BRA,2015,Coal,False,26.982,3.35
+Brazil,BRA,2015,Gas,False,79.49,13.8
+Brazil,BRA,2015,Other fossil,False,28.715,9.3
+Brazil,BRA,2015,Net imports,False,34.423,
+Brazil,BRA,2015,Wind and solar,True,21.685,7.729999999999999
+Brazil,BRA,2015,"Hydro, bioenergy and other renewables",True,409.623,108.92
+Brazil,BRA,2015,Renewables,True,431.308,116.65
+Brazil,BRA,2015,Clean,True,446.042,118.64
+Brazil,BRA,2015,Fossil,True,135.186,26.450000000000003
+Brazil,BRA,2015,Total generation,True,581.228,145.09000000000003
+Brazil,BRA,2015,Demand,True,615.651,
+Brazil,BRA,2016,Solar,False,0.085,0.14
+Brazil,BRA,2016,Wind,False,33.489,10.32
+Brazil,BRA,2016,Hydro,False,380.911,106.58
+Brazil,BRA,2016,Bioenergy,False,51.335,14.65
+Brazil,BRA,2016,Nuclear,False,15.864,1.99
+Brazil,BRA,2016,Coal,False,25.673,3.28
+Brazil,BRA,2016,Gas,False,56.485,14.19
+Brazil,BRA,2016,Other fossil,False,15.056,9.44
+Brazil,BRA,2016,Net imports,False,40.795,
+Brazil,BRA,2016,Wind and solar,True,33.574,10.46
+Brazil,BRA,2016,"Hydro, bioenergy and other renewables",True,432.246,121.23
+Brazil,BRA,2016,Renewables,True,465.82,131.69
+Brazil,BRA,2016,Clean,True,481.684,133.68
+Brazil,BRA,2016,Fossil,True,97.214,26.91
+Brazil,BRA,2016,Total generation,True,578.898,160.58999999999995
+Brazil,BRA,2016,Demand,True,619.693,
+Brazil,BRA,2017,Solar,False,0.832,1.21
+Brazil,BRA,2017,Wind,False,42.373,12.45
+Brazil,BRA,2017,Hydro,False,370.906,107.55
+Brazil,BRA,2017,Bioenergy,False,52.912,15.04
+Brazil,BRA,2017,Nuclear,False,15.739,1.99
+Brazil,BRA,2017,Coal,False,22.852,2.83
+Brazil,BRA,2017,Gas,False,65.593,13.02
+Brazil,BRA,2017,Other fossil,False,18.119,10.73
+Brazil,BRA,2017,Net imports,False,36.355,
+Brazil,BRA,2017,Wind and solar,True,43.205,13.66
+Brazil,BRA,2017,"Hydro, bioenergy and other renewables",True,423.819,122.59
+Brazil,BRA,2017,Renewables,True,467.024,136.25
+Brazil,BRA,2017,Clean,True,482.763,138.23999999999998
+Brazil,BRA,2017,Fossil,True,106.564,26.58
+Brazil,BRA,2017,Total generation,True,589.327,164.82
+Brazil,BRA,2017,Demand,True,625.682,
+Brazil,BRA,2018,Solar,False,3.461,2.46
+Brazil,BRA,2018,Wind,False,48.475,14.51
+Brazil,BRA,2018,Hydro,False,388.971,107.75
+Brazil,BRA,2018,Bioenergy,False,54.382,15.14
+Brazil,BRA,2018,Nuclear,False,15.674,1.99
+Brazil,BRA,2018,Coal,False,20.802,2.83
+Brazil,BRA,2018,Gas,False,54.622,13.37
+Brazil,BRA,2018,Other fossil,False,15.009,9.04
+Brazil,BRA,2018,Net imports,False,34.979,
+Brazil,BRA,2018,Wind and solar,True,51.937,16.97
+Brazil,BRA,2018,"Hydro, bioenergy and other renewables",True,443.353,122.89
+Brazil,BRA,2018,Renewables,True,495.29,139.86
+Brazil,BRA,2018,Clean,True,510.964,141.85
+Brazil,BRA,2018,Fossil,True,90.433,25.24
+Brazil,BRA,2018,Total generation,True,601.396,167.09
+Brazil,BRA,2018,Demand,True,636.375,
+Brazil,BRA,2019,Solar,False,6.655,4.67
+Brazil,BRA,2019,Wind,False,55.986,15.46
+Brazil,BRA,2019,Hydro,False,397.877,109.09
+Brazil,BRA,2019,Bioenergy,False,54.921,15.35
+Brazil,BRA,2019,Nuclear,False,16.129,1.99
+Brazil,BRA,2019,Coal,False,21.677,3.18
+Brazil,BRA,2019,Gas,False,65.958,14.14
+Brazil,BRA,2019,Other fossil,False,14.116,9.29
+Brazil,BRA,2019,Net imports,False,24.957,
+Brazil,BRA,2019,Wind and solar,True,62.64,20.130000000000003
+Brazil,BRA,2019,"Hydro, bioenergy and other renewables",True,452.798,124.44
+Brazil,BRA,2019,Renewables,True,515.438,144.57
+Brazil,BRA,2019,Clean,True,531.567,146.56
+Brazil,BRA,2019,Fossil,True,101.751,26.61
+Brazil,BRA,2019,Total generation,True,633.318,173.17
+Brazil,BRA,2019,Demand,True,658.275,
+Brazil,BRA,2020,Solar,False,10.748,8.39
+Brazil,BRA,2020,Wind,False,57.051,17.22
+Brazil,BRA,2020,Hydro,False,396.381,109.28
+Brazil,BRA,2020,Bioenergy,False,58.742,15.71
+Brazil,BRA,2020,Nuclear,False,14.053,1.99
+Brazil,BRA,2020,Coal,False,17.746,3.18
+Brazil,BRA,2020,Gas,False,59.48,15.7
+Brazil,BRA,2020,Other fossil,False,14.563,9.57
+Brazil,BRA,2020,Net imports,False,24.718,
+Brazil,BRA,2020,Wind and solar,True,67.799,25.61
+Brazil,BRA,2020,"Hydro, bioenergy and other renewables",True,455.123,124.99
+Brazil,BRA,2020,Renewables,True,522.922,150.6
+Brazil,BRA,2020,Clean,True,536.975,152.59
+Brazil,BRA,2020,Fossil,True,91.789,28.45
+Brazil,BRA,2020,Total generation,True,628.764,181.04
+Brazil,BRA,2020,Demand,True,653.482,
+Brazil,BRA,2021,Solar,False,16.752,14.31
+Brazil,BRA,2021,Wind,False,72.286,21.0
+Brazil,BRA,2021,Hydro,False,362.818,109.41
+Brazil,BRA,2021,Bioenergy,False,56.011,16.37
+Brazil,BRA,2021,Nuclear,False,14.705,1.99
+Brazil,BRA,2021,Coal,False,24.236,3.18
+Brazil,BRA,2021,Gas,False,86.957,17.1
+Brazil,BRA,2021,Other fossil,False,22.63,9.58
+Brazil,BRA,2021,Net imports,False,23.103,
+Brazil,BRA,2021,Wind and solar,True,89.038,35.31
+Brazil,BRA,2021,"Hydro, bioenergy and other renewables",True,418.83,125.78
+Brazil,BRA,2021,Renewables,True,507.868,161.09
+Brazil,BRA,2021,Clean,True,522.573,163.07999999999998
+Brazil,BRA,2021,Fossil,True,133.824,29.86
+Brazil,BRA,2021,Total generation,True,656.396,192.94000000000003
+Brazil,BRA,2021,Demand,True,679.499,
+Brazil,BRA,2022,Solar,False,30.126,25.07
+Brazil,BRA,2022,Wind,False,81.632,24.2
+Brazil,BRA,2022,Hydro,False,427.114,109.76
+Brazil,BRA,2022,Bioenergy,False,55.022,17.22
+Brazil,BRA,2022,Nuclear,False,14.559,1.99
+Brazil,BRA,2022,Coal,False,14.398,3.18
+Brazil,BRA,2022,Gas,False,42.11,17.62
+Brazil,BRA,2022,Other fossil,False,12.201,8.05
+Brazil,BRA,2022,Net imports,False,12.908,
+Brazil,BRA,2022,Wind and solar,True,111.758,49.27
+Brazil,BRA,2022,"Hydro, bioenergy and other renewables",True,482.135,126.98
+Brazil,BRA,2022,Renewables,True,593.893,176.25
+Brazil,BRA,2022,Clean,True,608.452,178.23999999999998
+Brazil,BRA,2022,Fossil,True,68.709,28.85
+Brazil,BRA,2022,Total generation,True,677.162,207.09
+Brazil,BRA,2022,Demand,True,690.07,
+Brazil,BRA,2023,Solar,False,50.633,37.56
+Brazil,BRA,2023,Wind,False,95.801,29.11
+Brazil,BRA,2023,Hydro,False,425.996,109.92
+Brazil,BRA,2023,Bioenergy,False,57.756,17.47
+Brazil,BRA,2023,Nuclear,False,14.504,1.99
+Brazil,BRA,2023,Coal,False,13.313,3.18
+Brazil,BRA,2023,Gas,False,38.589,17.77
+Brazil,BRA,2023,Other fossil,False,11.528,7.69
+Brazil,BRA,2023,Net imports,False,15.108,
+Brazil,BRA,2023,Wind and solar,True,146.434,66.67
+Brazil,BRA,2023,"Hydro, bioenergy and other renewables",True,483.752,127.39
+Brazil,BRA,2023,Renewables,True,630.186,194.06
+Brazil,BRA,2023,Clean,True,644.689,196.05
+Brazil,BRA,2023,Fossil,True,63.43,28.64
+Brazil,BRA,2023,Total generation,True,708.119,224.69
+Brazil,BRA,2023,Demand,True,723.227,
+Brazil,BRA,2024,Solar,False,70.665,53.11
+Brazil,BRA,2024,Wind,False,107.654,32.92
+Brazil,BRA,2024,Hydro,False,421.799,109.98
+Brazil,BRA,2024,Bioenergy,False,61.433,17.79
+Brazil,BRA,2024,Nuclear,False,15.767,1.99
+Brazil,BRA,2024,Coal,False,14.126,3.1
+Brazil,BRA,2024,Gas,False,47.792,17.77
+Brazil,BRA,2024,Other fossil,False,12.1,8.01
+Brazil,BRA,2024,Net imports,False,11.588,
+Brazil,BRA,2024,Wind and solar,True,178.319,86.03
+Brazil,BRA,2024,"Hydro, bioenergy and other renewables",True,483.232,127.77
+Brazil,BRA,2024,Renewables,True,661.551,213.8
+Brazil,BRA,2024,Clean,True,677.317,215.79
+Brazil,BRA,2024,Fossil,True,74.018,28.880000000000003
+Brazil,BRA,2024,Total generation,True,751.335,244.67
+Brazil,BRA,2024,Demand,True,762.924,
+Brazil,BRA,2025,Solar,False,88.016,64.69
+Brazil,BRA,2025,Wind,False,115.837,34.87
+Brazil,BRA,2025,Hydro,False,397.896,110.27
+Brazil,BRA,2025,Bioenergy,False,61.596,18.36
+Brazil,BRA,2025,Nuclear,False,15.797,1.99
+Brazil,BRA,2025,Coal,False,15.622,3.0
+Brazil,BRA,2025,Gas,False,59.401,19.45
+Brazil,BRA,2025,Other fossil,False,9.507,8.01
+Brazil,BRA,2025,Net imports,False,11.588,
+Brazil,BRA,2025,Wind and solar,True,203.853,99.56
+Brazil,BRA,2025,"Hydro, bioenergy and other renewables",True,459.492,128.63
+Brazil,BRA,2025,Renewables,True,663.345,228.19
+Brazil,BRA,2025,Clean,True,679.142,230.18
+Brazil,BRA,2025,Fossil,True,84.531,30.46
+Brazil,BRA,2025,Total generation,True,763.673,260.64
+Brazil,BRA,2025,Demand,True,775.261,
+China,CHN,2015,Solar,False,39.481,43.55
+China,CHN,2015,Wind,False,185.591,131.05
+China,CHN,2015,Hydro,False,1114.515,296.5
+China,CHN,2015,Bioenergy,False,38.973,5.64
+China,CHN,2015,Nuclear,False,171.378,27.17
+China,CHN,2015,Coal,False,4058.84,879.65
+China,CHN,2015,Gas,False,166.907,63.86
+China,CHN,2015,Other fossil,False,23.133,6.68
+China,CHN,2015,Net imports,False,-12.444,
+China,CHN,2015,Wind and solar,True,225.072,174.60000000000002
+China,CHN,2015,"Hydro, bioenergy and other renewables",True,1153.488,302.14
+China,CHN,2015,Renewables,True,1378.56,476.74
+China,CHN,2015,Clean,True,1549.938,503.91
+China,CHN,2015,Fossil,True,4248.88,950.19
+China,CHN,2015,Total generation,True,5798.818,1454.1
+China,CHN,2015,Demand,True,5786.374,
+China,CHN,2016,Solar,False,66.528,77.82
+China,CHN,2016,Wind,False,240.86,148.52
+China,CHN,2016,Hydro,False,1153.268,305.38
+China,CHN,2016,Bioenergy,False,47.08,6.4
+China,CHN,2016,Nuclear,False,213.178,33.64
+China,CHN,2016,Coal,False,4165.506,921.08
+China,CHN,2016,Gas,False,188.28,67.49
+China,CHN,2016,Other fossil,False,27.679,4.96
+China,CHN,2016,Net imports,False,-12.722,
+China,CHN,2016,Wind and solar,True,307.388,226.34
+China,CHN,2016,"Hydro, bioenergy and other renewables",True,1200.348,311.78
+China,CHN,2016,Renewables,True,1507.736,538.12
+China,CHN,2016,Clean,True,1720.915,571.76
+China,CHN,2016,Fossil,True,4381.465,993.53
+China,CHN,2016,Total generation,True,6102.38,1565.29
+China,CHN,2016,Demand,True,6089.657,
+China,CHN,2017,Solar,False,117.8,130.83
+China,CHN,2017,Wind,False,304.6,164.37
+China,CHN,2017,Hydro,False,1165.065,314.38
+China,CHN,2017,Bioenergy,False,57.025,7.59
+China,CHN,2017,Nuclear,False,248.1,35.82
+China,CHN,2017,Coal,False,4443.197,954.21
+China,CHN,2017,Gas,False,203.2,73.09
+China,CHN,2017,Other fossil,False,32.66,5.61
+China,CHN,2017,Net imports,False,-13.047,
+China,CHN,2017,Wind and solar,True,422.4,295.20000000000005
+China,CHN,2017,"Hydro, bioenergy and other renewables",True,1222.09,321.97
+China,CHN,2017,Renewables,True,1644.49,617.17
+China,CHN,2017,Clean,True,1892.59,652.99
+China,CHN,2017,Fossil,True,4679.057,1032.91
+China,CHN,2017,Total generation,True,6571.647,1685.8999999999996
+China,CHN,2017,Demand,True,6558.6,
+China,CHN,2018,Solar,False,176.9,175.26
+China,CHN,2018,Wind,False,365.8,184.66
+China,CHN,2018,Hydro,False,1198.887,322.27
+China,CHN,2018,Bioenergy,False,65.434,8.66
+China,CHN,2018,Nuclear,False,295.0,44.66
+China,CHN,2018,Coal,False,4776.274,976.69
+China,CHN,2018,Gas,False,215.5,81.91
+China,CHN,2018,Other fossil,False,39.439,6.3
+China,CHN,2018,Net imports,False,-15.218,
+China,CHN,2018,Wind and solar,True,542.7,359.92
+China,CHN,2018,"Hydro, bioenergy and other renewables",True,1264.321,330.93
+China,CHN,2018,Renewables,True,1807.021,690.85
+China,CHN,2018,Clean,True,2102.021,735.51
+China,CHN,2018,Fossil,True,5031.212,1064.9
+China,CHN,2018,Total generation,True,7133.233,1800.41
+China,CHN,2018,Demand,True,7118.015,
+China,CHN,2019,Solar,False,224.0,204.97
+China,CHN,2019,Wind,False,405.3,209.58
+China,CHN,2019,Hydro,False,1272.538,327.75
+China,CHN,2019,Bioenergy,False,77.538,10.53
+China,CHN,2019,Nuclear,False,348.7,48.74
+China,CHN,2019,Coal,False,4865.086,1019.28
+China,CHN,2019,Gas,False,232.5,90.82
+China,CHN,2019,Other fossil,False,45.866,7.76
+China,CHN,2019,Net imports,False,-16.797,
+China,CHN,2019,Wind and solar,True,629.3,414.55
+China,CHN,2019,"Hydro, bioenergy and other renewables",True,1350.076,338.28
+China,CHN,2019,Renewables,True,1979.375,752.83
+China,CHN,2019,Clean,True,2328.076,801.57
+China,CHN,2019,Fossil,True,5143.452,1117.86
+China,CHN,2019,Total generation,True,7471.528,1919.43
+China,CHN,2019,Demand,True,7454.731,
+China,CHN,2020,Solar,False,261.1,253.86
+China,CHN,2020,Wind,False,466.5,281.99
+China,CHN,2020,Hydro,False,1321.709,338.67
+China,CHN,2020,Bioenergy,False,90.52,14.19
+China,CHN,2020,Nuclear,False,366.2,49.89
+China,CHN,2020,Coal,False,4930.977,1048.86
+China,CHN,2020,Gas,False,252.5,97.95
+China,CHN,2020,Other fossil,False,56.054,9.49
+China,CHN,2020,Net imports,False,-17.042,
+China,CHN,2020,Wind and solar,True,727.6,535.85
+China,CHN,2020,"Hydro, bioenergy and other renewables",True,1412.228,352.86
+China,CHN,2020,Renewables,True,2139.828,888.71
+China,CHN,2020,Clean,True,2506.028,938.6
+China,CHN,2020,Fossil,True,5239.532,1156.3
+China,CHN,2020,Total generation,True,7745.56,2094.9000000000005
+China,CHN,2020,Demand,True,7728.518,
+China,CHN,2021,Solar,False,327.0,306.97
+China,CHN,2021,Wind,False,655.8,328.97
+China,CHN,2021,Hydro,False,1300.6,354.53
+China,CHN,2021,Bioenergy,False,103.085,16.7
+China,CHN,2021,Nuclear,False,407.5,53.26
+China,CHN,2021,Coal,False,5341.047,1074.01
+China,CHN,2021,Gas,False,287.1,105.06
+China,CHN,2021,Other fossil,False,73.717,12.53
+China,CHN,2021,Net imports,False,-14.238,
+China,CHN,2021,Wind and solar,True,982.8,635.94
+China,CHN,2021,"Hydro, bioenergy and other renewables",True,1403.685,371.23
+China,CHN,2021,Renewables,True,2386.485,1007.17
+China,CHN,2021,Clean,True,2793.985,1060.43
+China,CHN,2021,Fossil,True,5701.864,1191.6
+China,CHN,2021,Total generation,True,8495.849,2252.03
+China,CHN,2021,Demand,True,8481.611,
+China,CHN,2022,Solar,False,427.27,393.03
+China,CHN,2022,Wind,False,762.67,365.96
+China,CHN,2022,Hydro,False,1303.9,367.71
+China,CHN,2022,Bioenergy,False,109.0,17.46
+China,CHN,2022,Nuclear,False,417.78,55.53
+China,CHN,2022,Coal,False,5422.278,1101.21
+China,CHN,2022,Gas,False,275.624,113.06
+China,CHN,2022,Other fossil,False,81.895,13.87
+China,CHN,2022,Net imports,False,-12.95,
+China,CHN,2022,Wind and solar,True,1189.94,758.99
+China,CHN,2022,"Hydro, bioenergy and other renewables",True,1412.9,385.17
+China,CHN,2022,Renewables,True,2602.84,1144.16
+China,CHN,2022,Clean,True,3020.62,1199.6899999999998
+China,CHN,2022,Fossil,True,5779.797,1228.14
+China,CHN,2022,Total generation,True,8800.417,2427.83
+China,CHN,2022,Demand,True,8787.467,
+China,CHN,2023,Solar,False,584.15,609.92
+China,CHN,2023,Wind,False,885.87,441.89
+China,CHN,2023,Hydro,False,1232.15,370.6
+China,CHN,2023,Bioenergy,False,118.725,18.37
+China,CHN,2023,Nuclear,False,434.72,56.91
+China,CHN,2023,Coal,False,5761.32,1146.51
+China,CHN,2023,Gas,False,297.8,122.12
+China,CHN,2023,Other fossil,False,88.007,14.9
+China,CHN,2023,Net imports,False,-17.08,
+China,CHN,2023,Wind and solar,True,1470.02,1051.81
+China,CHN,2023,"Hydro, bioenergy and other renewables",True,1350.875,388.97
+China,CHN,2023,Renewables,True,2820.895,1440.78
+China,CHN,2023,Clean,True,3255.615,1497.69
+China,CHN,2023,Fossil,True,6147.127,1283.5300000000002
+China,CHN,2023,Total generation,True,9402.742,2781.22
+China,CHN,2023,Demand,True,9385.662,
+China,CHN,2024,Solar,False,839.04,887.1
+China,CHN,2024,Wind,False,997.04,521.27
+China,CHN,2024,Hydro,False,1363.81,377.26
+China,CHN,2024,Bioenergy,False,124.183,18.61
+China,CHN,2024,Nuclear,False,450.85,60.83
+China,CHN,2024,Coal,False,5836.352,1173.38
+China,CHN,2024,Gas,False,320.719,138.94
+China,CHN,2024,Other fossil,False,93.014,15.79
+China,CHN,2024,Net imports,False,-17.0,
+China,CHN,2024,Wind and solar,True,1836.08,1408.37
+China,CHN,2024,"Hydro, bioenergy and other renewables",True,1487.993,395.87
+China,CHN,2024,Renewables,True,3324.073,1804.24
+China,CHN,2024,Clean,True,3774.923,1865.07
+China,CHN,2024,Fossil,True,6250.085,1328.11
+China,CHN,2024,Total generation,True,10025.008,3193.18
+China,CHN,2024,Demand,True,10008.008,
+China,CHN,2025,Solar,False,1173.24,1202.18
+China,CHN,2025,Wind,False,1127.92,640.63
+China,CHN,2025,Hydro,False,1392.157,382.08
+China,CHN,2025,Bioenergy,False,136.642,18.77
+China,CHN,2025,Nuclear,False,485.23,62.48
+China,CHN,2025,Coal,False,5755.915,1243.29
+China,CHN,2025,Gas,False,337.61,160.51
+China,CHN,2025,Other fossil,False,97.026,16.57
+China,CHN,2025,Net imports,False,-19.469,
+China,CHN,2025,Wind and solar,True,2301.16,1842.81
+China,CHN,2025,"Hydro, bioenergy and other renewables",True,1528.8,400.85
+China,CHN,2025,Renewables,True,3829.96,2243.66
+China,CHN,2025,Clean,True,4315.19,2306.14
+China,CHN,2025,Fossil,True,6190.551,1420.37
+China,CHN,2025,Total generation,True,10505.74,3726.51
+China,CHN,2025,Demand,True,10486.272,
+India,IND,2015,Solar,False,7.093,5.7
+India,IND,2015,Wind,False,32.741,25.09
+India,IND,2015,Hydro,False,133.475,42.32
+India,IND,2015,Bioenergy,False,18.361,5.34
+India,IND,2015,Nuclear,False,38.308,5.78
+India,IND,2015,Coal,False,1006.555,189.55
+India,IND,2015,Gas,False,64.768,30.17
+India,IND,2015,Other fossil,False,9.259,13.39
+India,IND,2015,Net imports,False,0.094,
+India,IND,2015,Wind and solar,True,39.834,30.79
+India,IND,2015,"Hydro, bioenergy and other renewables",True,151.836,47.66
+India,IND,2015,Renewables,True,191.67,78.45
+India,IND,2015,Clean,True,229.977,84.23
+India,IND,2015,Fossil,True,1080.582,233.11
+India,IND,2015,Total generation,True,1310.56,317.3399999999999
+India,IND,2015,Demand,True,1310.654,
+India,IND,2016,Solar,False,12.203,9.98
+India,IND,2016,Wind,False,43.453,28.7
+India,IND,2016,Hydro,False,128.555,42.84
+India,IND,2016,Bioenergy,False,17.202,8.76
+India,IND,2016,Nuclear,False,37.898,5.78
+India,IND,2016,Coal,False,1073.604,207.05
+India,IND,2016,Gas,False,72.624,31.37
+India,IND,2016,Other fossil,False,9.409,14.08
+India,IND,2016,Net imports,False,-1.093,
+India,IND,2016,Wind and solar,True,55.656,38.68
+India,IND,2016,"Hydro, bioenergy and other renewables",True,145.756,51.6
+India,IND,2016,Renewables,True,201.412,90.28
+India,IND,2016,Clean,True,239.309,96.06
+India,IND,2016,Fossil,True,1155.637,252.50000000000003
+India,IND,2016,Total generation,True,1394.946,348.55999999999995
+India,IND,2016,Demand,True,1393.853,
+India,IND,2017,Solar,False,22.365,18.26
+India,IND,2017,Wind,False,52.629,32.85
+India,IND,2017,Hydro,False,135.979,44.74
+India,IND,2017,Bioenergy,False,14.988,9.27
+India,IND,2017,Nuclear,False,37.414,6.78
+India,IND,2017,Coal,False,1115.237,212.47
+India,IND,2017,Gas,False,74.991,32.04
+India,IND,2017,Other fossil,False,8.794,14.18
+India,IND,2017,Net imports,False,-1.592,
+India,IND,2017,Wind and solar,True,74.994,51.11
+India,IND,2017,"Hydro, bioenergy and other renewables",True,150.967,54.010000000000005
+India,IND,2017,Renewables,True,225.961,105.12
+India,IND,2017,Clean,True,263.375,111.9
+India,IND,2017,Fossil,True,1199.023,258.69
+India,IND,2017,Total generation,True,1462.398,370.59
+India,IND,2017,Demand,True,1460.806,
+India,IND,2018,Solar,False,37.451,27.48
+India,IND,2018,Wind,False,60.311,35.29
+India,IND,2018,Hydro,False,139.923,45.32
+India,IND,2018,Bioenergy,False,18.403,9.98
+India,IND,2018,Nuclear,False,39.051,6.78
+India,IND,2018,Coal,False,1198.861,217.99
+India,IND,2018,Gas,False,71.257,33.32
+India,IND,2018,Other fossil,False,6.403,15.76
+India,IND,2018,Net imports,False,-3.837,
+India,IND,2018,Wind and solar,True,97.762,62.77
+India,IND,2018,"Hydro, bioenergy and other renewables",True,158.326,55.3
+India,IND,2018,Renewables,True,256.088,118.07
+India,IND,2018,Clean,True,295.139,124.85
+India,IND,2018,Fossil,True,1276.521,267.07
+India,IND,2018,Total generation,True,1571.66,391.92
+India,IND,2018,Demand,True,1567.823,
+India,IND,2019,Solar,False,48.952,35.25
+India,IND,2019,Wind,False,63.314,37.51
+India,IND,2019,Hydro,False,162.285,45.49
+India,IND,2019,Bioenergy,False,18.988,10.06
+India,IND,2019,Nuclear,False,45.163,6.78
+India,IND,2019,Coal,False,1198.76,225.63
+India,IND,2019,Gas,False,71.949,32.62
+India,IND,2019,Other fossil,False,3.068,14.15
+India,IND,2019,Net imports,False,-3.14,
+India,IND,2019,Wind and solar,True,112.266,72.75999999999999
+India,IND,2019,"Hydro, bioenergy and other renewables",True,181.274,55.55
+India,IND,2019,Renewables,True,293.539,128.31
+India,IND,2019,Clean,True,338.702,135.09
+India,IND,2019,Fossil,True,1273.777,272.4
+India,IND,2019,Total generation,True,1612.479,407.49
+India,IND,2019,Demand,True,1609.339,
+India,IND,2020,Solar,False,63.034,39.71
+India,IND,2020,Wind,False,60.427,38.56
+India,IND,2020,Hydro,False,163.941,45.98
+India,IND,2020,Bioenergy,False,19.884,10.35
+India,IND,2020,Nuclear,False,44.613,6.78
+India,IND,2020,Coal,False,1143.778,225.69
+India,IND,2020,Gas,False,74.794,32.31
+India,IND,2020,Other fossil,False,3.092,17.06
+India,IND,2020,Net imports,False,-0.108,
+India,IND,2020,Wind and solar,True,123.461,78.27000000000001
+India,IND,2020,"Hydro, bioenergy and other renewables",True,183.825,56.33
+India,IND,2020,Renewables,True,307.286,134.6
+India,IND,2020,Clean,True,351.899,141.38
+India,IND,2020,Fossil,True,1221.664,275.06
+India,IND,2020,Total generation,True,1573.563,416.44
+India,IND,2020,Demand,True,1573.455,
+India,IND,2021,Solar,False,75.516,49.98
+India,IND,2021,Wind,False,68.094,40.07
+India,IND,2021,Hydro,False,160.565,46.78
+India,IND,2021,Bioenergy,False,21.197,10.37
+India,IND,2021,Nuclear,False,43.918,6.78
+India,IND,2021,Coal,False,1255.557,231.01
+India,IND,2021,Gas,False,60.402,31.0
+India,IND,2021,Other fossil,False,3.386,19.1
+India,IND,2021,Net imports,False,-0.026,
+India,IND,2021,Wind and solar,True,143.61,90.05
+India,IND,2021,"Hydro, bioenergy and other renewables",True,181.762,57.15
+India,IND,2021,Renewables,True,325.373,147.2
+India,IND,2021,Clean,True,369.291,153.98
+India,IND,2021,Fossil,True,1319.345,281.11
+India,IND,2021,Total generation,True,1688.635,435.09
+India,IND,2021,Demand,True,1688.609,
+India,IND,2022,Solar,False,105.859,63.48
+India,IND,2022,Wind,False,70.045,41.93
+India,IND,2022,Hydro,False,175.087,47.22
+India,IND,2022,Bioenergy,False,23.293,10.41
+India,IND,2022,Nuclear,False,46.195,6.78
+India,IND,2022,Coal,False,1344.423,232.19
+India,IND,2022,Gas,False,46.171,31.02
+India,IND,2022,Other fossil,False,3.482,19.07
+India,IND,2022,Net imports,False,-1.731,
+India,IND,2022,Wind and solar,True,175.904,105.41
+India,IND,2022,"Hydro, bioenergy and other renewables",True,198.38,57.63
+India,IND,2022,Renewables,True,374.284,163.04
+India,IND,2022,Clean,True,420.478,169.82
+India,IND,2022,Fossil,True,1394.077,282.28
+India,IND,2022,Total generation,True,1814.555,452.1
+India,IND,2022,Demand,True,1812.823,
+India,IND,2023,Solar,False,125.514,73.05
+India,IND,2023,Wind,False,82.106,44.74
+India,IND,2023,Hydro,False,149.347,47.33
+India,IND,2023,Bioenergy,False,22.29,10.46
+India,IND,2023,Nuclear,False,48.204,7.48
+India,IND,2023,Coal,False,1447.387,237.5
+India,IND,2023,Gas,False,50.933,31.5
+India,IND,2023,Other fossil,False,9.859,19.13
+India,IND,2023,Net imports,False,-2.059,
+India,IND,2023,Wind and solar,True,207.62,117.79
+India,IND,2023,"Hydro, bioenergy and other renewables",True,171.637,57.79
+India,IND,2023,Renewables,True,379.257,175.58
+India,IND,2023,Clean,True,427.462,183.06
+India,IND,2023,Fossil,True,1508.179,288.13
+India,IND,2023,Total generation,True,1935.641,471.19000000000005
+India,IND,2023,Demand,True,1933.582,
+India,IND,2024,Solar,False,153.167,98.48
+India,IND,2024,Wind,False,81.544,48.16
+India,IND,2024,Hydro,False,156.655,47.51
+India,IND,2024,Bioenergy,False,23.063,10.93
+India,IND,2024,Nuclear,False,54.704,8.18
+India,IND,2024,Coal,False,1513.525,241.49
+India,IND,2024,Gas,False,56.604,31.32
+India,IND,2024,Other fossil,False,13.405,19.2
+India,IND,2024,Net imports,False,-2.3,
+India,IND,2024,Wind and solar,True,234.711,146.64
+India,IND,2024,"Hydro, bioenergy and other renewables",True,179.718,58.44
+India,IND,2024,Renewables,True,414.429,205.08
+India,IND,2024,Clean,True,469.133,213.26
+India,IND,2024,Fossil,True,1583.534,292.01
+India,IND,2024,Total generation,True,2052.667,505.27
+India,IND,2024,Demand,True,2050.367,
+India,IND,2025,Solar,False,206.101,135.5
+India,IND,2025,Wind,False,104.007,54.51
+India,IND,2025,Hydro,False,178.202,49.12
+India,IND,2025,Bioenergy,False,25.739,10.96
+India,IND,2025,Nuclear,False,53.815,8.78
+India,IND,2025,Coal,False,1464.171,250.65
+India,IND,2025,Gas,False,47.841,26.62
+India,IND,2025,Other fossil,False,13.011,19.32
+India,IND,2025,Net imports,False,1.224,
+India,IND,2025,Wind and solar,True,310.107,190.01
+India,IND,2025,"Hydro, bioenergy and other renewables",True,203.941,60.08
+India,IND,2025,Renewables,True,514.048,250.09
+India,IND,2025,Clean,True,567.863,258.87
+India,IND,2025,Fossil,True,1525.023,296.59
+India,IND,2025,Total generation,True,2092.886,555.46
+India,IND,2025,Demand,True,2094.11,
+South Africa,ZAF,2015,Solar,False,2.4,1.35
+South Africa,ZAF,2015,Wind,False,3.07,1.08
+South Africa,ZAF,2015,Hydro,False,0.73,0.75
+South Africa,ZAF,2015,Bioenergy,False,0.32,0.25
+South Africa,ZAF,2015,Nuclear,False,12.24,1.94
+South Africa,ZAF,2015,Coal,False,227.3,39.9
+South Africa,ZAF,2015,Gas,False,0.0,0.62
+South Africa,ZAF,2015,Other fossil,False,3.99,2.42
+South Africa,ZAF,2015,Net imports,False,-1.55,
+South Africa,ZAF,2015,Wind and solar,True,5.47,2.43
+South Africa,ZAF,2015,"Hydro, bioenergy and other renewables",True,1.05,1.0
+South Africa,ZAF,2015,Renewables,True,6.52,3.43
+South Africa,ZAF,2015,Clean,True,18.76,5.37
+South Africa,ZAF,2015,Fossil,True,231.29,42.94
+South Africa,ZAF,2015,Total generation,True,250.05,48.31
+South Africa,ZAF,2015,Demand,True,248.5,
+South Africa,ZAF,2016,Solar,False,3.01,1.9
+South Africa,ZAF,2016,Wind,False,4.21,1.47
+South Africa,ZAF,2016,Hydro,False,0.62,0.75
+South Africa,ZAF,2016,Bioenergy,False,0.33,0.26
+South Africa,ZAF,2016,Nuclear,False,15.03,1.94
+South Africa,ZAF,2016,Coal,False,229.58,39.9
+South Africa,ZAF,2016,Gas,False,0.0,1.29
+South Africa,ZAF,2016,Other fossil,False,0.03,2.42
+South Africa,ZAF,2016,Net imports,False,-5.99,
+South Africa,ZAF,2016,Wind and solar,True,7.22,3.37
+South Africa,ZAF,2016,"Hydro, bioenergy and other renewables",True,0.95,1.01
+South Africa,ZAF,2016,Renewables,True,8.17,4.38
+South Africa,ZAF,2016,Clean,True,23.2,6.319999999999999
+South Africa,ZAF,2016,Fossil,True,229.61,43.61
+South Africa,ZAF,2016,Total generation,True,252.81,49.92999999999999
+South Africa,ZAF,2016,Demand,True,246.82,
+South Africa,ZAF,2017,Solar,False,3.94,2.21
+South Africa,ZAF,2017,Wind,False,7.02,2.09
+South Africa,ZAF,2017,Hydro,False,0.78,0.75
+South Africa,ZAF,2017,Bioenergy,False,0.39,0.26
+South Africa,ZAF,2017,Nuclear,False,14.19,1.94
+South Africa,ZAF,2017,Coal,False,228.7,41.49
+South Africa,ZAF,2017,Gas,False,0.0,1.29
+South Africa,ZAF,2017,Other fossil,False,0.12,2.42
+South Africa,ZAF,2017,Net imports,False,-6.63,
+South Africa,ZAF,2017,Wind and solar,True,10.96,4.3
+South Africa,ZAF,2017,"Hydro, bioenergy and other renewables",True,1.17,1.01
+South Africa,ZAF,2017,Renewables,True,12.13,5.31
+South Africa,ZAF,2017,Clean,True,26.32,7.25
+South Africa,ZAF,2017,Fossil,True,228.82,45.2
+South Africa,ZAF,2017,Total generation,True,255.14,52.45
+South Africa,ZAF,2017,Demand,True,248.51,
+South Africa,ZAF,2018,Solar,False,4.54,2.51
+South Africa,ZAF,2018,Wind,False,6.41,2.09
+South Africa,ZAF,2018,Hydro,False,1.1,0.75
+South Africa,ZAF,2018,Bioenergy,False,0.43,0.26
+South Africa,ZAF,2018,Nuclear,False,11.58,1.94
+South Africa,ZAF,2018,Coal,False,231.01,42.29
+South Africa,ZAF,2018,Gas,False,0.0,1.29
+South Africa,ZAF,2018,Other fossil,False,1.23,2.42
+South Africa,ZAF,2018,Net imports,False,-4.7,
+South Africa,ZAF,2018,Wind and solar,True,10.95,4.6
+South Africa,ZAF,2018,"Hydro, bioenergy and other renewables",True,1.53,1.01
+South Africa,ZAF,2018,Renewables,True,12.48,5.609999999999999
+South Africa,ZAF,2018,Clean,True,24.06,7.55
+South Africa,ZAF,2018,Fossil,True,232.24,46.0
+South Africa,ZAF,2018,Total generation,True,256.3,53.55
+South Africa,ZAF,2018,Demand,True,251.6,
+South Africa,ZAF,2019,Solar,False,5.4,2.81
+South Africa,ZAF,2019,Wind,False,6.63,2.09
+South Africa,ZAF,2019,Hydro,False,0.74,0.75
+South Africa,ZAF,2019,Bioenergy,False,0.43,0.26
+South Africa,ZAF,2019,Nuclear,False,13.25,1.94
+South Africa,ZAF,2019,Coal,False,225.26,43.88
+South Africa,ZAF,2019,Gas,False,0.0,1.29
+South Africa,ZAF,2019,Other fossil,False,1.36,2.42
+South Africa,ZAF,2019,Net imports,False,-5.17,
+South Africa,ZAF,2019,Wind and solar,True,12.03,4.9
+South Africa,ZAF,2019,"Hydro, bioenergy and other renewables",True,1.17,1.01
+South Africa,ZAF,2019,Renewables,True,13.2,5.91
+South Africa,ZAF,2019,Clean,True,26.45,7.85
+South Africa,ZAF,2019,Fossil,True,226.62,47.59
+South Africa,ZAF,2019,Total generation,True,253.07,55.44
+South Africa,ZAF,2019,Demand,True,247.9,
+South Africa,ZAF,2020,Solar,False,6.98,3.71
+South Africa,ZAF,2020,Wind,False,6.41,2.52
+South Africa,ZAF,2020,Hydro,False,1.47,0.75
+South Africa,ZAF,2020,Bioenergy,False,0.41,0.26
+South Africa,ZAF,2020,Nuclear,False,9.9,1.94
+South Africa,ZAF,2020,Coal,False,214.08,44.68
+South Africa,ZAF,2020,Gas,False,0.0,1.29
+South Africa,ZAF,2020,Other fossil,False,1.49,2.42
+South Africa,ZAF,2020,Net imports,False,-3.82,
+South Africa,ZAF,2020,Wind and solar,True,13.39,6.23
+South Africa,ZAF,2020,"Hydro, bioenergy and other renewables",True,1.88,1.01
+South Africa,ZAF,2020,Renewables,True,15.27,7.24
+South Africa,ZAF,2020,Clean,True,25.17,9.18
+South Africa,ZAF,2020,Fossil,True,215.57,48.39
+South Africa,ZAF,2020,Total generation,True,240.74,57.57
+South Africa,ZAF,2020,Demand,True,236.92,
+South Africa,ZAF,2021,Solar,False,7.84,4.21
+South Africa,ZAF,2021,Wind,False,8.65,2.49
+South Africa,ZAF,2021,Hydro,False,2.02,0.75
+South Africa,ZAF,2021,Bioenergy,False,0.41,0.26
+South Africa,ZAF,2021,Nuclear,False,12.35,1.93
+South Africa,ZAF,2021,Coal,False,210.92,46.27
+South Africa,ZAF,2021,Gas,False,0.0,1.29
+South Africa,ZAF,2021,Other fossil,False,3.27,2.42
+South Africa,ZAF,2021,Net imports,False,-3.57,
+South Africa,ZAF,2021,Wind and solar,True,16.49,6.7
+South Africa,ZAF,2021,"Hydro, bioenergy and other renewables",True,2.43,1.01
+South Africa,ZAF,2021,Renewables,True,18.92,7.71
+South Africa,ZAF,2021,Clean,True,31.27,9.64
+South Africa,ZAF,2021,Fossil,True,214.19,49.98
+South Africa,ZAF,2021,Total generation,True,245.46,59.620000000000005
+South Africa,ZAF,2021,Demand,True,241.89,
+South Africa,ZAF,2022,Solar,False,10.401,5.71
+South Africa,ZAF,2022,Wind,False,9.7,3.16
+South Africa,ZAF,2022,Hydro,False,3.1,0.75
+South Africa,ZAF,2022,Bioenergy,False,0.36,0.26
+South Africa,ZAF,2022,Nuclear,False,10.1,1.94
+South Africa,ZAF,2022,Coal,False,201.77,45.89
+South Africa,ZAF,2022,Gas,False,0.0,1.29
+South Africa,ZAF,2022,Other fossil,False,3.68,2.42
+South Africa,ZAF,2022,Net imports,False,-1.51,
+South Africa,ZAF,2022,Wind and solar,True,20.101,8.870000000000001
+South Africa,ZAF,2022,"Hydro, bioenergy and other renewables",True,3.46,1.01
+South Africa,ZAF,2022,Renewables,True,23.561,9.88
+South Africa,ZAF,2022,Clean,True,33.661,11.82
+South Africa,ZAF,2022,Fossil,True,205.45,49.6
+South Africa,ZAF,2022,Total generation,True,239.111,61.42
+South Africa,ZAF,2022,Demand,True,237.601,
+South Africa,ZAF,2023,Solar,False,14.743,8.01
+South Africa,ZAF,2023,Wind,False,11.6,3.44
+South Africa,ZAF,2023,Hydro,False,2.0,0.75
+South Africa,ZAF,2023,Bioenergy,False,0.47,0.26
+South Africa,ZAF,2023,Nuclear,False,8.1,1.93
+South Africa,ZAF,2023,Coal,False,192.29,45.89
+South Africa,ZAF,2023,Gas,False,0.0,1.29
+South Africa,ZAF,2023,Other fossil,False,3.68,2.42
+South Africa,ZAF,2023,Net imports,False,-0.55,
+South Africa,ZAF,2023,Wind and solar,True,26.343,11.45
+South Africa,ZAF,2023,"Hydro, bioenergy and other renewables",True,2.47,1.01
+South Africa,ZAF,2023,Renewables,True,28.813,12.46
+South Africa,ZAF,2023,Clean,True,36.913,14.39
+South Africa,ZAF,2023,Fossil,True,195.97,49.6
+South Africa,ZAF,2023,Total generation,True,232.883,63.99
+South Africa,ZAF,2023,Demand,True,232.333,
+South Africa,ZAF,2024,Solar,False,18.394,9.06
+South Africa,ZAF,2024,Wind,False,11.1,3.44
+South Africa,ZAF,2024,Hydro,False,1.1,0.75
+South Africa,ZAF,2024,Bioenergy,False,0.47,0.26
+South Africa,ZAF,2024,Nuclear,False,7.8,1.93
+South Africa,ZAF,2024,Coal,False,206.81,46.69
+South Africa,ZAF,2024,Gas,False,0.0,1.29
+South Africa,ZAF,2024,Other fossil,False,1.94,2.42
+South Africa,ZAF,2024,Net imports,False,-1.3,
+South Africa,ZAF,2024,Wind and solar,True,29.494,12.5
+South Africa,ZAF,2024,"Hydro, bioenergy and other renewables",True,1.57,1.01
+South Africa,ZAF,2024,Renewables,True,31.064,13.51
+South Africa,ZAF,2024,Clean,True,38.864,15.44
+South Africa,ZAF,2024,Fossil,True,208.75,50.4
+South Africa,ZAF,2024,Total generation,True,247.614,65.84
+South Africa,ZAF,2024,Demand,True,246.314,
+South Africa,ZAF,2025,Solar,False,19.537,11.26
+South Africa,ZAF,2025,Wind,False,11.31,4.33
+South Africa,ZAF,2025,Hydro,False,1.82,0.75
+South Africa,ZAF,2025,Bioenergy,False,0.47,0.26
+South Africa,ZAF,2025,Nuclear,False,10.21,1.93
+South Africa,ZAF,2025,Coal,False,197.538,47.49
+South Africa,ZAF,2025,Gas,False,0.0,1.29
+South Africa,ZAF,2025,Other fossil,False,1.945,2.42
+South Africa,ZAF,2025,Net imports,False,-5.935,
+South Africa,ZAF,2025,Wind and solar,True,30.847,15.59
+South Africa,ZAF,2025,"Hydro, bioenergy and other renewables",True,2.29,1.01
+South Africa,ZAF,2025,Renewables,True,33.137,16.6
+South Africa,ZAF,2025,Clean,True,43.348,18.53
+South Africa,ZAF,2025,Fossil,True,199.483,51.2
+South Africa,ZAF,2025,Total generation,True,242.831,69.73
+South Africa,ZAF,2025,Demand,True,236.896,
+Thailand,THA,2015,Solar,False,2.378,1.42
+Thailand,THA,2015,Wind,False,0.328,0.23
+Thailand,THA,2015,Hydro,False,3.878,3.08
+Thailand,THA,2015,Bioenergy,False,13.736,3.1
+Thailand,THA,2015,Coal,False,34.582,5.78
+Thailand,THA,2015,Gas,False,128.525,23.75
+Thailand,THA,2015,Other fossil,False,0.923,
+Thailand,THA,2015,Net imports,False,12.148,
+Thailand,THA,2015,Wind and solar,True,2.706,1.65
+Thailand,THA,2015,"Hydro, bioenergy and other renewables",True,17.614,6.18
+Thailand,THA,2015,Renewables,True,20.32,7.83
+Thailand,THA,2015,Clean,True,20.32,7.83
+Thailand,THA,2015,Fossil,True,164.03,29.53
+Thailand,THA,2015,Total generation,True,184.35,37.36
+Thailand,THA,2015,Demand,True,196.498,
+Thailand,THA,2016,Solar,False,3.553,2.45
+Thailand,THA,2016,Wind,False,0.383,0.51
+Thailand,THA,2016,Hydro,False,3.651,3.09
+Thailand,THA,2016,Bioenergy,False,16.305,3.25
+Thailand,THA,2016,Coal,False,37.107,5.78
+Thailand,THA,2016,Gas,False,126.15,28.38
+Thailand,THA,2016,Other fossil,False,0.491,
+Thailand,THA,2016,Net imports,False,18.389,
+Thailand,THA,2016,Wind and solar,True,3.936,2.96
+Thailand,THA,2016,"Hydro, bioenergy and other renewables",True,19.956,6.34
+Thailand,THA,2016,Renewables,True,23.892,9.3
+Thailand,THA,2016,Clean,True,23.892,9.3
+Thailand,THA,2016,Fossil,True,163.748,34.16
+Thailand,THA,2016,Total generation,True,187.64,43.46
+Thailand,THA,2016,Demand,True,206.029,
+Thailand,THA,2017,Solar,False,4.543,2.7
+Thailand,THA,2017,Wind,False,1.109,0.63
+Thailand,THA,2017,Hydro,False,4.833,3.09
+Thailand,THA,2017,Bioenergy,False,17.918,3.63
+Thailand,THA,2017,Coal,False,35.732,5.78
+Thailand,THA,2017,Gas,False,121.044,30.12
+Thailand,THA,2017,Other fossil,False,0.33,
+Thailand,THA,2017,Net imports,False,23.321,
+Thailand,THA,2017,Wind and solar,True,5.652,3.33
+Thailand,THA,2017,"Hydro, bioenergy and other renewables",True,22.751,6.72
+Thailand,THA,2017,Renewables,True,28.403,10.05
+Thailand,THA,2017,Clean,True,28.403,10.05
+Thailand,THA,2017,Fossil,True,157.107,35.9
+Thailand,THA,2017,Total generation,True,185.51,45.95000000000001
+Thailand,THA,2017,Demand,True,208.831,
+Thailand,THA,2018,Solar,False,4.537,2.97
+Thailand,THA,2018,Wind,False,1.641,1.1
+Thailand,THA,2018,Hydro,False,7.783,3.11
+Thailand,THA,2018,Bioenergy,False,21.166,3.88
+Thailand,THA,2018,Coal,False,35.796,5.78
+Thailand,THA,2018,Gas,False,116.265,31.03
+Thailand,THA,2018,Other fossil,False,0.177,
+Thailand,THA,2018,Net imports,False,25.576,
+Thailand,THA,2018,Wind and solar,True,6.178,4.07
+Thailand,THA,2018,"Hydro, bioenergy and other renewables",True,28.949,6.99
+Thailand,THA,2018,Renewables,True,35.127,11.06
+Thailand,THA,2018,Clean,True,35.127,11.06
+Thailand,THA,2018,Fossil,True,152.239,36.81
+Thailand,THA,2018,Total generation,True,187.366,47.87
+Thailand,THA,2018,Demand,True,212.942,
+Thailand,THA,2019,Solar,False,5.146,2.99
+Thailand,THA,2019,Wind,False,3.67,1.51
+Thailand,THA,2019,Hydro,False,6.446,3.11
+Thailand,THA,2019,Bioenergy,False,23.214,3.94
+Thailand,THA,2019,Coal,False,35.825,6.14
+Thailand,THA,2019,Gas,False,121.841,31.64
+Thailand,THA,2019,Other fossil,False,1.125,
+Thailand,THA,2019,Net imports,False,22.665,
+Thailand,THA,2019,Wind and solar,True,8.816,4.5
+Thailand,THA,2019,"Hydro, bioenergy and other renewables",True,29.66,7.05
+Thailand,THA,2019,Renewables,True,38.476,11.55
+Thailand,THA,2019,Clean,True,38.476,11.55
+Thailand,THA,2019,Fossil,True,158.791,37.78
+Thailand,THA,2019,Total generation,True,197.267,49.33
+Thailand,THA,2019,Demand,True,219.932,
+Thailand,THA,2020,Solar,False,5.031,2.98
+Thailand,THA,2020,Wind,False,3.22,1.51
+Thailand,THA,2020,Hydro,False,4.681,3.11
+Thailand,THA,2020,Bioenergy,False,21.266,4.07
+Thailand,THA,2020,Coal,False,36.823,6.14
+Thailand,THA,2020,Gas,False,113.859,31.68
+Thailand,THA,2020,Other fossil,False,0.722,
+Thailand,THA,2020,Net imports,False,26.933,
+Thailand,THA,2020,Wind and solar,True,8.251,4.49
+Thailand,THA,2020,"Hydro, bioenergy and other renewables",True,25.947,7.18
+Thailand,THA,2020,Renewables,True,34.198,11.67
+Thailand,THA,2020,Clean,True,34.198,11.67
+Thailand,THA,2020,Fossil,True,151.404,37.82
+Thailand,THA,2020,Total generation,True,185.602,49.49
+Thailand,THA,2020,Demand,True,212.535,
+Thailand,THA,2021,Solar,False,5.015,3.07
+Thailand,THA,2021,Wind,False,3.552,1.55
+Thailand,THA,2021,Hydro,False,4.682,3.11
+Thailand,THA,2021,Bioenergy,False,23.556,4.49
+Thailand,THA,2021,Coal,False,36.065,6.14
+Thailand,THA,2021,Gas,False,113.113,32.93
+Thailand,THA,2021,Other fossil,False,0.716,
+Thailand,THA,2021,Net imports,False,31.387,
+Thailand,THA,2021,Wind and solar,True,8.567,4.62
+Thailand,THA,2021,"Hydro, bioenergy and other renewables",True,28.238,7.6
+Thailand,THA,2021,Renewables,True,36.805,12.22
+Thailand,THA,2021,Clean,True,36.805,12.22
+Thailand,THA,2021,Fossil,True,149.894,39.07
+Thailand,THA,2021,Total generation,True,186.699,51.29
+Thailand,THA,2021,Demand,True,218.086,
+Thailand,THA,2022,Solar,False,5.152,3.19
+Thailand,THA,2022,Wind,False,3.036,1.55
+Thailand,THA,2022,Hydro,False,6.79,3.13
+Thailand,THA,2022,Bioenergy,False,24.454,4.5
+Thailand,THA,2022,Coal,False,35.523,6.14
+Thailand,THA,2022,Gas,False,114.637,35.26
+Thailand,THA,2022,Other fossil,False,1.732,
+Thailand,THA,2022,Net imports,False,33.41,
+Thailand,THA,2022,Wind and solar,True,8.188,4.74
+Thailand,THA,2022,"Hydro, bioenergy and other renewables",True,31.244,7.63
+Thailand,THA,2022,Renewables,True,39.432,12.37
+Thailand,THA,2022,Clean,True,39.432,12.37
+Thailand,THA,2022,Fossil,True,151.891,41.4
+Thailand,THA,2022,Total generation,True,191.323,53.77
+Thailand,THA,2022,Demand,True,224.733,
+Thailand,THA,2023,Solar,False,5.436,3.3
+Thailand,THA,2023,Wind,False,3.519,1.54
+Thailand,THA,2023,Hydro,False,6.758,3.13
+Thailand,THA,2023,Bioenergy,False,28.803,4.43
+Thailand,THA,2023,Coal,False,30.433,6.14
+Thailand,THA,2023,Gas,False,129.402,36.11
+Thailand,THA,2023,Other fossil,False,0.888,
+Thailand,THA,2023,Net imports,False,30.549,
+Thailand,THA,2023,Wind and solar,True,8.955,4.84
+Thailand,THA,2023,"Hydro, bioenergy and other renewables",True,35.561,7.56
+Thailand,THA,2023,Renewables,True,44.516,12.4
+Thailand,THA,2023,Clean,True,44.516,12.4
+Thailand,THA,2023,Fossil,True,160.723,42.25
+Thailand,THA,2023,Total generation,True,205.239,54.65
+Thailand,THA,2023,Demand,True,235.788,
+Thailand,THA,2024,Solar,False,9.105,3.39
+Thailand,THA,2024,Wind,False,3.503,1.54
+Thailand,THA,2024,Hydro,False,6.609,3.13
+Thailand,THA,2024,Bioenergy,False,28.185,4.35
+Thailand,THA,2024,Coal,False,33.259,5.99
+Thailand,THA,2024,Gas,False,136.373,38.13
+Thailand,THA,2024,Other fossil,False,0.276,
+Thailand,THA,2024,Net imports,False,32.408,
+Thailand,THA,2024,Wind and solar,True,12.608,4.93
+Thailand,THA,2024,"Hydro, bioenergy and other renewables",True,34.794,7.479999999999999
+Thailand,THA,2024,Renewables,True,47.402,12.41
+Thailand,THA,2024,Clean,True,47.402,12.41
+Thailand,THA,2024,Fossil,True,169.909,44.120000000000005
+Thailand,THA,2024,Total generation,True,217.311,56.53
+Thailand,THA,2024,Demand,True,249.719,
+Thailand,THA,2025,Solar,False,9.99,6.84
+Thailand,THA,2025,Wind,False,3.562,1.54
+Thailand,THA,2025,Hydro,False,7.833,3.13
+Thailand,THA,2025,Bioenergy,False,22.066,4.31
+Thailand,THA,2025,Coal,False,33.579,5.84
+Thailand,THA,2025,Gas,False,123.334,38.83
+Thailand,THA,2025,Other fossil,False,0.133,
+Thailand,THA,2025,Net imports,False,36.889,
+Thailand,THA,2025,Wind and solar,True,13.552,8.379999999999999
+Thailand,THA,2025,"Hydro, bioenergy and other renewables",True,29.899,7.439999999999999
+Thailand,THA,2025,Renewables,True,43.451,15.82
+Thailand,THA,2025,Clean,True,43.451,15.82
+Thailand,THA,2025,Fossil,True,157.046,44.67
+Thailand,THA,2025,Total generation,True,200.497,60.49
+Thailand,THA,2025,Demand,True,237.386,

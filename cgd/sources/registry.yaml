@@ -1,0 +1,182 @@
+# Source registry: every external dataset the toolkit reads.
+#
+# Adding a source, or changing its URL or licence, needs a human's approval (docs/agent-playbook.md, rule 7).
+# The files actually used are pinned in lock.json (path, SHA-256, retrieval date), and their
+# bytes are kept under the snapshots folder (site setting `snapshots`).
+#
+# fetch:
+#   url        download `url` once
+#   local      copy `path` (a file or folder; {pypsa_earth} and {home} are expanded)
+#   workspace  archive what PyPSA-Earth downloaded into a build workspace (`files`: globs
+#              relative to the workspace; {name}, {iso3}, {iso3_lower} expanded), after the stage
+#              that downloads it; replay links the snapshot back so nothing is downloaded again
+#   manual     a small table a human adds under cgd/sources/manual/ (see manual/README.md)
+#   none       too large to snapshot; the file used is hashed in each manifest instead
+# scope: global (one snapshot) or country (one per ISO3)
+# coverage: what the toolkit relies on; `cgd sources status` checks it against the snapshot.
+
+ember_yearly:
+  title: Ember yearly electricity data (global)
+  publisher: Ember
+  url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv
+  fetch: url
+  scope: global
+  licence: CC BY 4.0
+  citation: "Ember (2025). Yearly Electricity Data. https://ember-energy.org/data/yearly-electricity-data/"
+  bibtex_key: ember_yearly
+  used_for: ["capacity by fuel (plants, renewables)", "annual demand and generation (checks)", "net imports"]
+
+ember_monthly:
+  title: Ember monthly electricity data (global)
+  publisher: Ember
+  url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+  fetch: url
+  scope: global
+  licence: CC BY 4.0
+  citation: "Ember (2025). Monthly Electricity Data. https://ember-energy.org/data/monthly-electricity-data/"
+  bibtex_key: ember_monthly
+  used_for: ["monthly hydro generation (hydro)"]
+
+irena_statistics:
+  title: IRENA Renewable Energy Statistics, 2025H2 extract
+  publisher: International Renewable Energy Agency
+  path: "{pypsa_earth}/data/IRENA_Statistics_Extract_2025H2.xlsx"
+  workspace_path: data/IRENA_Statistics_Extract_2025H2.xlsx
+  fetch: local
+  scope: global
+  licence: "IRENA terms: non-commercial use (as stated in PyPSA-Earth's code)"
+  citation: "IRENA (2025). Renewable Energy Statistics 2025. International Renewable Energy Agency, Abu Dhabi."
+  bibtex_key: irena_2025
+  coverage: {capacity_last_year: 2024, generation_last_year: 2023}
+  used_for: [renewable capacity estimate, hydro magnitudes before monthly scaling]
+
+demandcast:
+  title: DemandCast hourly electricity demand (forecasts on the historical period)
+  publisher: PyPSA-Earth / Open Energy Transition
+  path: "{pypsa_earth}/data/demand/forecasts_on_historical_period.parquet"
+  workspace_path: data/demand/forecasts_on_historical_period.parquet
+  fetch: local
+  scope: global
+  licence: to be confirmed before release
+  citation: "DemandCast: hourly electricity demand for every country, 2000-2024 (PyPSA-Earth data bundle)."
+  bibtex_key: demandcast
+  coverage: {last_year: 2024}
+  used_for: [hourly national demand]
+
+technology_data:
+  title: PyPSA technology-data cost assumptions v0.13.2
+  publisher: PyPSA
+  url: "https://raw.githubusercontent.com/PyPSA/technology-data/v0.13.2/outputs/costs_{cost_year}.csv"
+  workspace_path: "resources/{name}/costs_{cost_year}.csv"
+  fetch: url
+  scope: global
+  licence: CC BY 4.0 (data), GPL-3.0 (code)
+  citation: "Zeyen, E. et al. PyPSA technology-data v0.13.2. https://github.com/PyPSA/technology-data"
+  bibtex_key: technology_data
+  used_for: [marginal costs, efficiencies]
+
+gadm:
+  title: GADM administrative areas, version 4.1
+  publisher: GADM
+  url: "https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_{iso3}.gpkg"
+  fetch: workspace
+  files: ["data/gadm/gadm41_{iso3}/gadm41_{iso3}.gpkg"]
+  after_stage: grid
+  scope: country
+  licence: "GADM licence: non-commercial; no redistribution without permission"
+  citation: "GADM (2022). Database of Global Administrative Areas, version 4.1. https://gadm.org"
+  bibtex_key: gadm41
+  redistribute: false
+  used_for: [demand split over nodes, country shape]
+
+worldpop:
+  title: WorldPop population counts 2020, UN-adjusted, constrained
+  publisher: WorldPop
+  fetch: workspace
+  files: ["data/WorldPop/{iso3_lower}_ppp_2020_UNadj_constrained.tif"]
+  after_stage: grid
+  scope: country
+  licence: CC BY 4.0
+  citation: "WorldPop (2020). Global High Resolution Population Denominators Project. doi:10.5258/SOTON/WP00671"
+  bibtex_key: worldpop
+  used_for: [demand split over nodes, check C-DM-03]
+
+osm:
+  title: OpenStreetMap power infrastructure extract (via earth-osm)
+  publisher: OpenStreetMap contributors
+  fetch: workspace
+  files: ["resources/{name}/osm/raw/*"]
+  after_stage: grid
+  scope: country
+  licence: ODbL 1.0
+  citation: "OpenStreetMap contributors (retrieved {retrieved}). Planet dump retrieved from https://planet.osm.org"
+  bibtex_key: osm
+  used_for: [transmission grid]
+
+powerplantmatching_inputs:
+  title: powerplantmatching input databases (GEM trackers, GEO, GPD, CARMA, ...)
+  publisher: Global Energy Monitor and others, via powerplantmatching
+  path: "{home}/.local/share/powerplantmatching/data/in"
+  workspace_path: .local/share/powerplantmatching/data/in
+  fetch: local
+  scope: global
+  licence: "CC BY 4.0 (GEM trackers); others per database"
+  citation: "Global Energy Monitor (2025). Global Integrated Power Tracker; Gotzens, F. et al. (2019). powerplantmatching. doi:10.1016/j.esr.2019.100388"
+  bibtex_key: gem_ppm
+  used_for: [power plant list]
+
+ncar_era5:
+  title: ERA5 hourly reanalysis on single levels (NSF NCAR copy, ds633.0)
+  publisher: ECMWF / Copernicus Climate Change Service; NSF NCAR Research Data Archive
+  url: https://nsf-ncar-era5.s3.us-west-2.amazonaws.com/
+  fetch: none
+  scope: global
+  licence: Copernicus licence (attribution)
+  citation: "Hersbach, H. et al. (2020). The ERA5 global reanalysis. Q J R Meteorol Soc 146:1999-2049. doi:10.1002/qj.3803"
+  bibtex_key: era5
+  used_for: ["weather cutouts (wind, solar, runoff, temperature)"]
+
+national_statistics:
+  title: National statistics entered by hand (peaks, pumped storage, inflows, capacity)
+  publisher: various (each row cites its own source)
+  path: "{toolkit}/cgd/sources/manual/national_statistics.csv"
+  fetch: manual
+  scope: global
+  licence: per row
+  citation: "See each row's source column."
+  bibtex_key: national_statistics
+  used_for: ["checks C-DM-02 and C-PL-04", "options scale_to_national, national_monthly, cap_to_reference"]
+
+worldbank_pink_sheet:
+  title: World Bank Commodity Price Data (The Pink Sheet), monthly prices
+  publisher: World Bank
+  url: https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+  fetch: url
+  scope: global
+  licence: CC BY 4.0
+  citation: "World Bank (2026). Commodity Markets: Pink Sheet monthly prices. https://www.worldbank.org/en/research/commodity-markets"
+  bibtex_key: worldbank_pink_sheet
+  used_for: ["monthly fuel prices (D-DS-05 market_monthly): Natural gas Europe, Coal South African, Crude oil Brent"]
+
+ecb_usd_per_eur:
+  title: ECB euro reference exchange rate, US dollar, monthly average
+  publisher: European Central Bank
+  url: https://data-api.ecb.europa.eu/service/data/EXR/M.USD.EUR.SP00.A?format=csvdata&startPeriod=2018-01
+  fetch: url
+  scope: global
+  licence: "ECB statistics: free reuse with source acknowledged"
+  citation: "European Central Bank. Euro foreign exchange reference rates, series EXR.M.USD.EUR.SP00.A."
+  bibtex_key: ecb_exr
+  used_for: ["converting Pink Sheet USD prices to EUR (D-DS-05)"]
+
+eex_eua_auctions:
+  title: EEX Emission Spot Primary Market Auction Reports 2012-2025 (EU allowance auctions)
+  publisher: European Energy Exchange
+  url: https://www.eex.com/fileadmin/EEX/Downloads/Markets/Environmentals/EUA_Emission_Spot_Primary_Market_Auction_Report/Archive_Reports/emission-spot-primary-market-auction-report-2012-2025-data.zip
+  fetch: url
+  scope: global
+  licence: "EEX public market data: to be confirmed before release"
+  citation: "European Energy Exchange (2026). Emission Spot Primary Market Auction Report 2012-2025."
+  bibtex_key: eex_auctions
+  coverage: {last_year: 2025}
+  used_for: ["monthly EU ETS allowance price (D-DS-05 eu_ets_monthly)"]

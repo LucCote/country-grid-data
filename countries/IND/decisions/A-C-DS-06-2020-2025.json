@@ -1,0 +1,30 @@
+{
+  "id": "A-C-DS-06-2020-2025",
+  "kind": "acceptance",
+  "country": "IND",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "answers": [
+    "C-DS-06"
+  ],
+  "question": "Accept C-DS-06 as reported?",
+  "evidence": [
+    {
+      "note": "country_networks round 3 (2026-11-23), diagnose_india-<year>.json: spill 12.0-20.0 TWh of 87-115 TWh inflow; inflow above turbine capacity with no storage 22.8 TWh hourly, 14.2 daily-mean, 7.5 weekly-mean (2020)."
+    }
+  ],
+  "options_considered": [],
+  "rationale": "Hydro 9-10% below Ember (about 15 TWh/yr) because 14-17% of reservoir inflow spills. The solver spills only with turbines at capacity (15.36 of 15.44 TWh in 2020): ERA5 hourly runoff peaks in the afternoon (hourly max 1.66x the daily mean) and monsoon floods outlast PyPSA-Earth's 6 h reservoirs (D-HY-03 left at default). Coal is marginal in every hour, so the shortfall adds about 1% to coal generation and does not change the marginal unit. Accepted rather than adding national storage data.",
+  "sources": [
+    "ERA5 via atlite; Ember yearly 2025 release"
+  ],
+  "made_by": "Luc (chat 2026-11-23)",
+  "recorded_utc": "2026-11-24T03:53:46+00:00",
+  "approved_by": null
+}

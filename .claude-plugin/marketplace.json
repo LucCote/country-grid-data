@@ -1,0 +1,16 @@
+{
+  "name": "country-grid-data",
+  "owner": {
+    "name": "Luc Cote"
+  },
+  "metadata": {
+    "description": "The country-grid-data skill: build, check and document country-scale PyPSA-Earth power-system datasets with the cgd toolkit."
+  },
+  "plugins": [
+    {
+      "name": "country-grid-data",
+      "source": "./",
+      "description": "Build, check and document country-scale PyPSA-Earth datasets with the cgd toolkit."
+    }
+  ]
+}

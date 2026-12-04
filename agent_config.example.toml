@@ -1,0 +1,30 @@
+# Copy to agent_config.toml (kept out of git) and fill in. Read by run_agent.py.
+
+[llm]
+# Anthropic Messages API endpoint. Leave empty for https://api.anthropic.com, or set a
+# gateway/proxy URL that serves the same API (the SDK sends the key as "Authorization: Bearer").
+base_url = ""
+# The key itself, or leave empty and name an environment variable that holds it.
+api_key = ""
+api_key_env = "ANTHROPIC_API_KEY"
+model = "claude-opus-5-5"
+effort = "high"            # low | medium | high | xhigh | max: how hard the model thinks per turn
+max_tokens = 64000         # per model turn (streamed)
+# Server-side refusal fallback (beta). Set false if your gateway rejects the parameter.
+fallbacks = true
+max_retries = 4
+
+[paths]
+# Where builds, weather, workspaces and the agent's transcript go (needs hundreds of GB).
+out = "~/cgd_runs"
+snapshots = "~/cgd_runs/snapshots"
+# A clean clone made by ./get_pypsa_earth.sh; its pixi Python runs the toolkit.
+pypsa_earth = "~/cgd_runs/pypsa-earth"
+# Optional: the Python that runs the toolkit (default: PyPSA-Earth's pixi environment above),
+# and the folder of country profiles and decision records (default: countries/ next to this file).
+# python = ""
+# countries = ""
+
+[human]
+# Who approves decision records at the console (default: your login name).
+name = ""

@@ -1,0 +1,51 @@
+{
+  "id": "D-WX-01",
+  "kind": "decision",
+  "country": "CHN",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "question": "Which weather box should the cutouts cover?",
+  "evidence": [
+    {
+      "note": "The 2026-11-15 build downloaded ERA5 for x=[73, 136], y=[15, 54]. Mainland and Hainan, with sea room for near-shore offshore wind."
+    },
+    {
+      "note": "Not yet compared with the computed default (GADM bounds + 1 degree); `cgd survey` computes it, and C-WX-02 checks coverage of the bus regions."
+    }
+  ],
+  "options_considered": [
+    {
+      "option": "computed default (GADM bounds + 1 degree)",
+      "rejected_because": "would not reuse the cutouts already downloaded for the 2026-11-15 build"
+    },
+    {
+      "option": "the box of the 2026-11-15 build",
+      "chosen": true
+    }
+  ],
+  "choice": {
+    "weather.box": {
+      "x": [
+        73,
+        136
+      ],
+      "y": [
+        15,
+        54
+      ]
+    }
+  },
+  "rationale": "Keeps the existing, hash-checked cutouts, so the ported build reproduces the 2026-11-15 one.",
+  "sources": [
+    "country_networks/countries.json"
+  ],
+  "made_by": "agent (ported from country_networks/countries.json (the build of 2026-11-15))",
+  "approved_by": null,
+  "recorded_utc": "2026-11-18T00:00:00+00:00"
+}

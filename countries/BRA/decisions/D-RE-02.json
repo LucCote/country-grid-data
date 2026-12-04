@@ -1,0 +1,53 @@
+{
+  "id": "D-RE-02",
+  "kind": "decision",
+  "country": "BRA",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "question": "The weather-year capacity factors of solar and wind differ from Ember's. Scale availability to Ember generation?",
+  "evidence": [
+    {
+      "check": "C-RE-02",
+      "value": "available capacity factor wind 0.20-0.23, solar 0.15-0.16 (2020-2025)",
+      "reference": "Ember generation / year-end capacity wind 0.37-0.39, solar 0.13-0.16"
+    },
+    {
+      "check": "C-DS-01",
+      "value": "wind 0.51-0.62x Ember",
+      "note": "country_networks 2026-11-18 dispatch, omega_deferral_2020_2025/countries/QUALITY.md"
+    },
+    {
+      "note": "Brazil: the best bus reaches 0.29 against ~0.40 real, so the shortfall is the weather conversion (ERA5's known low bias over north-east Brazil), not where the capacity sits."
+    }
+  ],
+  "options_considered": [
+    {
+      "option": "as_weather",
+      "rejected_because": "wind (and China's solar) energy is off by up to half, and thermal output and CO2 absorb the difference"
+    },
+    {
+      "option": "scale to Ember's capacity factor (generation / mean capacity)",
+      "rejected_because": "overshoots generation where capacity grows within the year (China solar 2023 +22%)"
+    },
+    {
+      "option": "scale_to_ember: available energy on the network's year-end capacity = Ember generation",
+      "chosen": true
+    }
+  ],
+  "choice": {
+    "renewables.capacity_factors": "scale_to_ember"
+  },
+  "rationale": "The study needs each fuel's output, and so the margin, to match the year's; hourly timing still comes from the weather year.",
+  "sources": [
+    "Ember yearly electricity data (copy of 2026-11-16 in the run's reference/)"
+  ],
+  "made_by": "agent, at the user's request (2026-11-20: 'go ahead with the hydro and wind fixes')",
+  "approved_by": null,
+  "recorded_utc": "2026-11-20T00:00:00Z"
+}

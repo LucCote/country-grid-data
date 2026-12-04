@@ -1,0 +1,23 @@
+{
+  "id": "D-PL-03+D-PL-04",
+  "country": "IND",
+  "years": [2020, 2021, 2022, 2023, 2024, 2025],
+  "question": "GEO lists large coal stations as oil, next to the same plants from GEM. What should be done with them?",
+  "evidence": [
+    {"check": "C-PL-01", "value": "oil 61.0 GW", "reference": "Ember other fossil 17.1 GW (2020)", "status": "fail"},
+    {"check": "C-PL-02", "value": "most oil capacity, including every large record, is only in GEO", "status": "fail"},
+    {"note": "The largest 'oil' records are named '... Coal India' (e.g. Vindhyachal, Ramagundam) and sit at the coordinates of GEM coal plants (Ramagundam: 0.1 km)"}
+  ],
+  "options_considered": [
+    {"option": "keep GEO records", "rejected_because": "counts about 60 GW twice; no shedding is possible"},
+    {"option": "drop all GEO records", "rejected_because": "GEO also holds plants GEM lacks"},
+    {"option": "relabel by name, then drop GEO-only plants within 5 km of a GEM plant of the same fuel", "chosen": true}
+  ],
+  "choice": {"plants.fuel_from_name": true, "plants.duplicate_km": 5.0},
+  "result": "189 plants relabelled, 271 duplicates (82 GW) dropped; coal 226 GW = Ember (C-PL-01 pass)",
+  "rationale": "GEM trackers are maintained and plant-level; GEO is a superseded database with known fuel errors.",
+  "sources": ["GEM Global Coal Plant Tracker, July 2025", "Ember yearly electricity data, 2025 release"],
+  "made_by": "agent",
+  "approved_by": null,
+  "recorded_utc": "2026-11-18T00:00:00Z"
+}

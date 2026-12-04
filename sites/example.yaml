@@ -1,0 +1,12 @@
+# A site file: copy to ../site.yaml (or anywhere, and export CGD_SITE=<path>), then edit.
+# Every key is optional; environment variables (CGD_OUT, ...) override these values.
+# `~` and `$VARS` are expanded in paths.
+
+# Networks, workspaces, logs and reports. Needs hundreds of GB for a large country.
+out: ~/cgd_runs
+# Pinned copies of every input (default: <out>/snapshots).
+# snapshots: ~/cgd_runs/snapshots
+# The clean PyPSA-Earth clone made by ./get_pypsa_earth.sh (default: <out>/pypsa-earth).
+# pypsa_earth: ~/cgd_runs/pypsa-earth
+# Country profiles and decision records (default: countries/ in the toolkit; keep it in git).
+# countries: ~/my-countries

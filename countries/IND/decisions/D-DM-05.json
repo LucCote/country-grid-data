@@ -1,0 +1,43 @@
+{
+  "kind": "decision",
+  "country": "IND",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "approved_by": null,
+  "made_by": "agent, at the user's request (2026-11-23: calibrations 'Cap bioenergy at Ember' and 'Scale demand to Ember')",
+  "recorded_utc": "2026-11-23T00:00:00Z",
+  "sources": [
+    "Ember yearly electricity data (copy of 2026-11-16 in the run's reference/)"
+  ],
+  "id": "D-DM-05",
+  "question": "DemandCast's annual demand differs from Ember's. Scale it?",
+  "evidence": [
+    {
+      "check": "C-DM-01",
+      "value": "DemandCast 1,425-1,817 TWh vs Ember 1,562-1,915 TWh in 2020-23 (-5 to -9%); 2025 reuses 2024's profile"
+    },
+    {
+      "note": "omega_deferral_2020_2025/countries/QUALITY.md; low demand leaves thermal plants idle that ran in reality"
+    }
+  ],
+  "options_considered": [
+    {
+      "option": "as_source",
+      "rejected_because": "thermal output, and so the margin, too low in the years DemandCast is short"
+    },
+    {
+      "option": "scale_to_ember",
+      "chosen": true
+    }
+  ],
+  "choice": {
+    "demand.annual_level": "scale_to_ember"
+  },
+  "rationale": "The study's margins depend on how much thermal capacity runs; the hourly shape and bus split are kept."
+}

@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "country-grid-data"
+dynamic = ["version"]
+description = "Country-scale, hourly, dispatchable PyPSA-Earth datasets with every calibration decision on the record"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["pypsa", "pypsa-earth", "power systems", "energy modelling", "reproducibility"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+# cgd runs inside PyPSA-Earth's pixi environment (get_pypsa_earth.sh), which provides these at the
+# versions PyPSA-Earth's lock file pins. The bounds below are what the toolkit is tested with.
+dependencies = [
+    "pypsa>=0.30,<0.31",
+    "linopy>=0.5",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "geopandas>=1.0",
+    "rasterio>=1.4",
+    "shapely>=2.0",
+    "xarray>=2024.1",
+    "atlite>=0.4",
+    "networkx>=3.0",
+    "requests>=2.31",
+    "h5netcdf>=1.3",
+    "pyarrow>=14",
+]
+
+[project.optional-dependencies]
+highs = ["highspy>=1.7"]
+gurobi = ["gurobipy>=11"]
+agent = ["anthropic>=2.13"]  # run_agent.py (needs Python >= 3.11 for tomllib)
+dev = ["pytest>=8", "ruff>=0.15"]
+
+[project.scripts]
+cgd = "cgd.cli:main"
+
+[tool.setuptools]
+packages = ["cgd", "cgd.checks", "cgd.sources"]
+
+[tool.setuptools.dynamic]
+version = { attr = "cgd.__version__" }
+
+[tool.setuptools.package-data]
+cgd = ["sources/registry.yaml", "sources/lock.json", "sources/manual/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+filterwarnings = ["ignore::FutureWarning", "ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+include = ["*.py"]  # Python only; code in the docs is illustrative
+# A verbatim copy of country_networks/ncar/era5.py, kept identical for the equivalence tests.
+extend-exclude = ["cgd/ncar_era5.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "SIM", "I", "C4", "PIE", "RET", "N"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["cgd", "conftest"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E731"]  # small lambdas keep test fixtures readable

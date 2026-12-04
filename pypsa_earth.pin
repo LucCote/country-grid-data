@@ -1,0 +1,5 @@
+# The PyPSA-Earth the toolkit runs: an unmodified clone of this commit from GitHub.
+# get_pypsa_earth.sh reads this file; cgd refuses a checkout at another commit or with local changes.
+# Changing the version is a deliberate, recorded step: edit both lines, rerun the script, rebuild.
+PYPSA_EARTH_REPO=https://github.com/pypsa-meets-earth/pypsa-earth.git
+PYPSA_EARTH_COMMIT=deed23526bf6d335da383f53b68c3f32411db13b

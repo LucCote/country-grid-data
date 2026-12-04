@@ -1,0 +1,12 @@
+# local configuration (may hold an API key or machine paths)
+agent_config.toml
+site.yaml
+
+# Python
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/

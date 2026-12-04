@@ -1,0 +1,46 @@
+{
+  "id": "D-GR-01",
+  "kind": "decision",
+  "country": "CHN",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "question": "How many nodes should the network have?",
+  "evidence": [
+    {
+      "note": "About 9,000 buses before clustering and about 7.7 PWh demand: at 50 nodes large provinces collapse into single nodes."
+    },
+    {
+      "check": "C-GR-03",
+      "value": "~29 AC nodes of 200 before the converter merge",
+      "status": "fail",
+      "reference": "200 requested"
+    }
+  ],
+  "options_considered": [
+    {
+      "option": "50 nodes (default)",
+      "rejected_because": "too coarse for China's grid"
+    },
+    {
+      "option": "200 nodes, with converter buses merged (D-GR-02)",
+      "chosen": true
+    }
+  ],
+  "choice": {
+    "grid.nodes": 200
+  },
+  "rationale": "200 nodes keep provincial grids distinct; the build fits in 96 GB, the dispatch needs 128 GB.",
+  "result": "built 2026-11-15/16 with 200 nodes",
+  "sources": [
+    "country_networks/README.md"
+  ],
+  "made_by": "agent (ported from country_networks/countries.json (the build of 2026-11-15))",
+  "approved_by": null,
+  "recorded_utc": "2026-11-18T00:00:00+00:00"
+}
