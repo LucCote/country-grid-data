@@ -62,9 +62,12 @@ at the console for each approval. To give Claude Code the skill, install it as a
 repository is its own marketplace; the toolkit itself still needs the install above):
 
 ```bash
-claude plugin marketplace add https://github.mit.edu/luccote/country-grid-data.git
+claude plugin marketplace add LucCote/country-grid-data      # github.com
 claude plugin install country-grid-data@country-grid-data
 ```
+
+The repository is mirrored at https://github.com/LucCote/country-grid-data and https://github.mit.edu/luccote/country-grid-data; MIT users can add the marketplace
+from either (`claude plugin marketplace add https://github.mit.edu/luccote/country-grid-data.git`).
  [Getting started](docs/getting-started.md) walks through both.
 
 ## Documentation

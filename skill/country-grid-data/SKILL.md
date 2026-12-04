@@ -20,7 +20,7 @@ It prints `ready`, a list of checks with fixes, and the `paths` of the toolkit, 
 this skill. If `ready` is false, report the failing checks and their fixes to the human and
 stop. If `cgd` is not found at all, the toolkit is not installed (installing this skill does
 not install it): ask the human where their clone is, or point them to the repository's
-`docs/getting-started.md` (https://github.mit.edu/luccote/country-grid-data), and stop. Every `cgd` command prints compact JSON; exit code 0 = done, 2 = done with open
+`docs/getting-started.md` (https://github.com/LucCote/country-grid-data), and stop. Every `cgd` command prints compact JSON; exit code 0 = done, 2 = done with open
 failures, 1 = error or blocked (the JSON says why).
 
 ## Rules

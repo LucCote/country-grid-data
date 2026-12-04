@@ -17,13 +17,14 @@ explains the rules both work under.
 The repository is a Claude Code plugin and its own marketplace, so the simplest way is:
 
 ```bash
-claude plugin marketplace add https://github.mit.edu/luccote/country-grid-data.git
+claude plugin marketplace add LucCote/country-grid-data
 claude plugin install country-grid-data@country-grid-data
 ```
 
-(in a session: `/plugin marketplace add https://github.mit.edu/luccote/country-grid-data.git`, then `/plugin install
-country-grid-data@country-grid-data`). The repository is on MIT's GitHub, so installing needs
-access to it (and git credentials for `github.mit.edu`). The plugin installs the skill only;
+(in a session: `/plugin marketplace add LucCote/country-grid-data`, then `/plugin install
+country-grid-data@country-grid-data`). The same repository is mirrored on MIT's GitHub; from
+there, add the marketplace with `claude plugin marketplace add https://github.mit.edu/luccote/country-grid-data.git`. Installing needs read
+access to whichever copy you use. The plugin installs the skill only;
 install the toolkit as in [getting-started.md](getting-started.md) so `cgd` runs.
 
 To use a local clone instead (for example while changing the skill), link the skill folder into

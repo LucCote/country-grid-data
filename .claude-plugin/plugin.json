@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Build, check and document a country's hourly, dispatchable PyPSA-Earth power-system dataset with the cgd toolkit: every result checked against Ember, IRENA, WorldPop and national statistics, every choice a reviewable decision record.",
   "author": {"name": "Luc Cote"},
-  "repository": "https://github.mit.edu/luccote/country-grid-data",
+  "repository": "https://github.com/LucCote/country-grid-data",
   "license": "MIT",
   "keywords": ["pypsa", "pypsa-earth", "power-systems", "energy-modelling", "reproducibility"],
   "skills": ["./skill"]
